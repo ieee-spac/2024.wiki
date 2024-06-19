@@ -1,8 +1,4 @@
 <details>
-<summary>Learning Log</summary>
-<br>
-
-<details>
   <summary>Project Management</summary>
 <br>
 
@@ -38,5 +34,3 @@
   - 
 
   </details>
-
-</details>
